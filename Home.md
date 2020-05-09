@@ -20,4 +20,4 @@ Objective of this exercise is to play around with different combinations and hav
 4. Make use of containers for local development as well as artefacts.
 5. Make use of banking domain as it would involve a lot of cross-functional-requirements
 
-## [Delivery Platform Implementations](https://en.wikipedia.org/wiki/List_of_build_automation_software)
+## [Delivery Platform Implementations](https://github.com/singsuyash/enterprise-platform/wiki/Delivery-Platform)
